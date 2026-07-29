@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div class="sidebar">
+            <div class="brand-block">
+                <p class="brand">Apple Music</p>
+                <p class="subtitle">A complete music player.</p>
+            </div>
+            <div class="upload-card">
+                <p>Bring your old songs</p>
+                <label for="fileInput" class="upload-btn">Add Local Music</label>
+                <input type="file" name="" id="fileInput" accept="audio/*" multiple hidden>
+            </div>
+            <ul class="playlist">
+                <li class="playlist-item"></li>
+            </ul>
+        </div>
+        <main class="player-panel">
+            <div class="now-playing">
+                <div class="cover-art"></div>
+                <div class="track-meta">
+                    <p class="eye">Now Playing..</p>
+                    <h1>Select a track</h1>
+                    <p>Choose from a playlist to begin..</p>
+                </div>
+            </div>
+            <div class="controls">
+                <button></button>
+                <button></button>
+                <button></button>
+            </div>
+        </main>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

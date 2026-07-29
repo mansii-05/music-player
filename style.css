@@ -1,0 +1,143 @@
+/*Creating variables*/
+:root {
+    color-scheme: dark;
+    --bg: #060816;
+    --panel: rgba(17, 24, 39, 0.79);
+    --panel-strong: rgba(31, 41, 55, 0.95);
+    --accent: #8b5cf6;
+    --accent-2: #22d3ee;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --border: ;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--text);
+    background: #020024;
+    background: radial-gradient(circle, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 64%, rgba(0, 0, 0, 0.85) 100%);
+    display: grid;
+    place-items: center;
+    padding: 24px;
+   font-family: "Nunito", sans-serif;
+   font-optical-sizing: auto;
+}
+
+.app{
+    width: min(1100px, 100%);
+    display: grid;
+    gap: 25px;
+    grid-template-columns: 320px 1fr;
+    background-color: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(19px);
+    overflow: hidden;
+}
+
+.sidebar{
+    padding: 28px 20px;
+    background-color: rgba(2, 6, 23, 0.45);
+    border-right: 1px solid var(--border);
+}
+
+.brand-block{
+    margin-bottom: 24px;
+}
+
+.brand{
+    margin: 0;
+    font-size: 1.7rem;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.subtitle{
+    margin: 6px;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.upload-card{
+    padding: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    background: #b00e0e;
+    background: linear-gradient(90deg, rgba(176, 14, 14, 1) 47%, rgb(238, 134, 49) 80%);
+
+}
+.upload-card p{
+    color: rgb(238, 236, 236);
+    margin: 0 0 12px;
+}
+
+.upload-btn{
+    display: inline-block;
+    padding: 10px 14px;
+    border-radius: 100px ;
+    background-color: rgb(43, 31, 31);
+}
+
+.playlist{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+.playlist-item{
+    margin-top: 5px;
+    padding: 12px 135px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.04);
+    cursor: pointer;
+    border: 1px solid transparent;
+    gap: 20px;
+}
+
+.now-playing{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-radius: 25px;
+    border: 1px solid var(--border);
+    padding: 24px;
+    margin: 35px;
+}
+
+.cover-art{
+    width: 118px;
+    height: 118px;
+    border-radius: 25px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.01);
+}
+
+.eye{
+    margin: 0 0 8px;
+    letter-spacing: 0.2rem;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    font-size: 0.8rem;
+}
+
+.track-meta{
+    color: var(--muted);
+}
